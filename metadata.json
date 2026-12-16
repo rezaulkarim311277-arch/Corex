@@ -1,0 +1,6 @@
+{
+  "name": "Facebook",
+  "description": "Full-featured social network with News Feed, Stories, Reactions, Friends, Messenger, Watch, Marketplace, Groups, Notifications, and User Profiles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
